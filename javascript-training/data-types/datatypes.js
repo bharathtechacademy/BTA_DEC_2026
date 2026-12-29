@@ -144,3 +144,42 @@ let fruitsAndPrices2D = [ ["Apple" , 200], ["Banana" , 100], ["Orange" , 150] ];
 //Fruit name: banana, and fruit price: 100. If I want to access from a 2D array 
 console.log(fruitsAndPrices2D[1][0]); //banana 
 console.log(fruitsAndPrices2D[1][1]); //100
+
+//Function => A function is nothing but a block of code or a collection of statements written together to complete a specific task. 
+
+// Steps to create a function 
+
+//1. Identify the duplicate code and separate the same from the actual program. 
+//2. Copy the duplicate code and add the same inside the block. 
+//3. Update unique name along with the keyword `function` to each and every block. 
+
+//Function with return type 
+function getBalance() {
+    console.log("Navigate to the account balance page");
+    let accountBalance = 100000;
+    return accountBalance; //It will copy the local variable value to the function variable. 
+}
+
+//Function with parameters and without a return type 
+function launchBrowserAndLogin(browserName) {
+    console.log(`Launch the ${browserName} Browser`);
+    console.log("Enter the URL: https://www.qa.icici.com/");
+    console.log("Enter the username as 'Bharath' and password as 'Bharath@123'");
+    console.log("Click on the login button");
+}
+
+//Function without parameters and without return type
+function logoutAndCloseBrowser() {
+    console.log("Logout from the application");
+    console.log("Close the browser");
+}
+
+//Function that should return account name, account balance, and account status 
+function getAccountInfo() {
+    console.log("Navigate to the account balance page");
+    let accountInfo= ["Savings Account", 100000, true];
+    return accountInfo; //It will copy the local variable value to the function variable. 
+}
+
+
+//
