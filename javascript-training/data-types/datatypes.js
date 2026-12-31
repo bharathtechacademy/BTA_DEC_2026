@@ -67,13 +67,25 @@ console.log(empAge);
 
 //null : `null` represents a variable that has been declared and assigned to a `null` value intentionally. 
 let empSalary = 10000;
-console.log(empSalary+10000);//using
+console.log(empSalary + 10000);//using
 console.log(empSalary);
 empSalary = null;//assigning
 console.log(empSalary);
 
-//Symbol (TBD)
+//Symbol : 
+// Symbol is a data type that can help us to maintain a unique hidden identifier inside the object. 
+let countryOfOrigin = Symbol();
+let productInfo = {
+    "productId": 1234,
+    "productName": "Laptop",
+    "productPrice": 100000,
+    [countryOfOrigin]: "China",
+    "countryOfOrigin": "India"
+}
 
+console.log(productInfo);
+console.log(productInfo.countryOfOrigin);
+console.log(productInfo[countryOfOrigin]);
 
 //2. Non-primitive data types => Mutable data types (We can change the original value. )
 
@@ -135,11 +147,11 @@ console.log(fruitsAndPrices[3]);
 
 //2D Array : Array of multiple arrays together 
 
-let appleData = ["Apple" , 200];
-let bananaData = ["Banana" , 100];
-let orangeData = ["Orange" , 150];
+let appleData = ["Apple", 200];
+let bananaData = ["Banana", 100];
+let orangeData = ["Orange", 150];
 
-let fruitsAndPrices2D = [ ["Apple" , 200], ["Banana" , 100], ["Orange" , 150] ];
+let fruitsAndPrices2D = [["Apple", 200], ["Banana", 100], ["Orange", 150]];
 
 //Fruit name: banana, and fruit price: 100. If I want to access from a 2D array 
 console.log(fruitsAndPrices2D[1][0]); //banana 
@@ -177,9 +189,74 @@ function logoutAndCloseBrowser() {
 //Function that should return account name, account balance, and account status 
 function getAccountInfo() {
     console.log("Navigate to the account balance page");
-    let accountInfo= ["Savings Account", 100000, true];
+    let accountInfo = ["Savings Account", 100000, true];
     return accountInfo; //It will copy the local variable value to the function variable. 
 }
 
 
-//
+//ES6 Data Types
+
+//Set => Set represents a collection of unique values. 
+//Map => A map represents a collection of key-value pairs. 
+//Date => Date represents a specific point in time. 
+
+//Set => Set represents a collection of unique values. 
+
+//Before Set
+let empIds = [1234, 1235, 1234, 1237];
+console.log(empIds);
+console.log(empIds[1]);
+
+//After Set
+let empIdSet = new Set(); //Initially, an empty set will be created. 
+empIdSet.add(1234);
+empIdSet.add(1235);
+empIdSet.add(1234);
+empIdSet.add(1237);
+console.log(empIdSet);
+
+
+//Map => A map represents a collection of key-value pairs. 
+
+//Before Map
+let empInfo = {
+    "empId": 1234,
+    "empName": "Bharath",
+    "visStatus": true
+}
+console.log(empInfo);
+
+//After Map
+let empMap = new Map();
+empMap.set("empId", 1234);
+empMap.set("empName", "Bharath");
+empMap.set("visStatus", true);
+console.log(empMap);
+
+
+//Date => Date represents a specific point in time. 
+let currentDate = new Date();
+
+//Get current date. 
+let date = currentDate.getDate();
+console.log(date);
+
+//Get current month. 
+let month = currentDate.getMonth(); //0 - 11
+console.log(month + 1);
+
+//Get current year. 
+let year = currentDate.getFullYear();
+console.log(year);
+
+//Get current hours.
+let hours = currentDate.getHours();
+console.log(hours);
+
+//Get current minutes.
+let minutes = currentDate.getMinutes();
+console.log(minutes);
+
+//Get current seconds.
+let seconds = currentDate.getSeconds();
+console.log(seconds);

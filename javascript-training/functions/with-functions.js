@@ -53,6 +53,8 @@ function launchBrowserAndLogin(browserName) {
     console.log("Click on the login button");
 }
 
+
+
 //Function without parameters and without return type
 function logoutAndCloseBrowser() {
     console.log("Logout from the application");
